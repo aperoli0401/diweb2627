@@ -1,0 +1,27 @@
+/* Declaramos las clases que va a contener el css */
+:root{
+    --fnt : 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+    /* 3. Establecemos una paleta de colores */
+    --parrafos : black;
+    --titulos : white;
+
+}
+
+body {
+    /* 1. Selecciona una familia tipográfica */
+    font-family: var(--fnt);
+    /* 4. Aplicamos colores al fondo */
+    background-color: grey;
+}
+
+/* 2. Definimos los tamaños de los titulos y párrafos */
+h1, h2, h3{
+    font-size: 30px;
+    color: var(--titulos);
+}
+
+p{
+    font-size: 16px;
+    color: var(--parrafos);
+}
